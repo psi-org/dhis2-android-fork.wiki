@@ -24,7 +24,7 @@ Once the feedback option have been selected it will display the main feedback sc
 
 * Selecting the option " Show only failed " activates a second level of filtering that allow the user to display the questions that have a "No" by answer
 
-<img src="https://raw.githubusercontent.com/MCastro720/dhis2-android-fork/main/Images/Show%20only%20failed.jpeg" width="240" height="420">
+<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Show%20only%20failed.jpeg" width="240" height="420">
 
 * The scores of all sections ( Or by indicator in case of RDQA ) will be visible on the program feedback screen.
 
