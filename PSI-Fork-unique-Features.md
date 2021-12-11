@@ -11,7 +11,7 @@
 
 As of Nov 2021, PSI’s app has extra functionality that will display a **Feedback** tab located on the 3 dots menu when a Program of type “HNQIS” or “RDQA”.
 
-<img src="https://raw.githubusercontent.com/MCastro720/dhis2-android-fork/main/Images/feedback%20home%20screen.jpeg" width="460" height="420">
+<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/feedback%20home%20screen.jpeg" width="460" height="420">
 
 _HNQIS and RDQA feedback home screen_
 
