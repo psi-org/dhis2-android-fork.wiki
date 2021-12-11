@@ -53,7 +53,7 @@ This section provides information of the different versions of the Fork App that
     </tr>
      <tr>
         <td >APK </td>
-        <td > <A HREF="https://github.com/MCastro720/dhis2-android-fork/blob/main/APKs/V2.4.2/dhis2-v2.4.2-psi-fork-1-debug.apk"> 2.4.2</A></td>
+        <td > <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V2.4.2/dhis2-v2.4.2-psi-fork-1-debug.apk"> 2.4.2</A></td>
     </tr>
 </table>
 
@@ -77,7 +77,7 @@ This section provides information of the different versions of the Fork App that
     </tr>
      <tr>
         <td >APK </td>
-        <td > <A HREF="INSERTAR AQUI EL LINK"> - </A></td>
+        <td > <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V2.3.2/dhis2-v2.3.2-psi-fork-1-debug.apk"> 2.3.2 </A></td>
     </tr>
 </table>
 
@@ -100,7 +100,7 @@ This section provides information of the different versions of the Fork App that
     </tr>
      <tr>
         <td >APK </td>
-        <td > <A HREF="https://github.com/MCastro720/dhis2-android-fork/blob/main/APKs/V2.3.1/dhis2-v2.3.1-psi-fork-1-debug.apk"> 2.3.1</A></td>
+        <td > <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V2.3.1/dhis2-v2.3.1-psi-fork-1-debug.apk"> 2.3.1</A></td>
     </tr>
 </table>
 
@@ -122,7 +122,7 @@ This section provides information of the different versions of the Fork App that
     </tr>
      <tr>
         <td >APK </td>
-        <td > <A HREF="https://github.com/MCastro720/dhis2-android-fork/blob/main/APKs/V2.2.2/dhis2-v2.2.2-psi-fork-1-psi-debug.apk"> 2.2.2</A></td>
+        <td > <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V2.2.2/dhis2-v2.2.2-psi-fork-1-psi-debug.apk"> 2.2.2</A></td>
     </tr>
 </table>
 
@@ -144,7 +144,7 @@ This section provides information of the different versions of the Fork App that
     </tr>
      <tr>
         <td >APK </td>
-        <td > <A HREF="https://github.com/MCastro720/dhis2-android-fork/blob/main/APKs/V2.1.2/dhis2-v2.1.2-psi-fork-1-psi-debug.apk"> 2.1.2</A></td>
+        <td > <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V2.1.2/dhis2-v2.1.2-psi-fork-1-psi-debug.apk"> 2.1.2</A></td>
     </tr>
 </table>
 
