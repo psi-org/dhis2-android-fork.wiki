@@ -30,7 +30,7 @@ Once the feedback option have been selected it will display the main feedback sc
 
 * One of the most recent version of the Android Fork App allows the user to share this feedback with a colleague. For example if the user needs to share this info on Gmail he/she can click on the right bottom share icon of the feedback screen then select Gmail.
 
-<img src="https://raw.githubusercontent.com/MCastro720/dhis2-android-fork/main/Images/Share%20function.jpeg" width="460" height="420">
+<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Share%20function.jpeg" width="460" height="420">
 
 As the image above shows the Email body will be automatically filled with the Assessment conducted date, the assessment type and the link where the person who is receiving the email can find the whole feedback.
 
