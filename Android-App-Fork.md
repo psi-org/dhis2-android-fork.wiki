@@ -1,6 +1,6 @@
 # PSI’s Android App fork 
 
-<img src="https://raw.githubusercontent.com/MCastro720/dhis2-android-fork/main/Images/Logo.png" width="240" height="240">
+<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Logo.png" width="240" height="240">
 
 # Why should you use it ?
 
