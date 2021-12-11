@@ -45,7 +45,7 @@ To active the feedback module (_See the left image below_):
 3. Select _**Feedback**_ Option
 
 
-<img src="https://raw.githubusercontent.com/MCastro720/dhis2-android-fork/main/Images/how%20to%20display%20feedback.jpeg" width="460" height="420">
+<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/how%20to%20display%20feedback.jpeg" width="460" height="420">
 
 _Displaying Feedback module on HNQIS and RDQA programs_
 
