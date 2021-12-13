@@ -20,23 +20,19 @@ _HNQIS and RDQA feedback home screen_
 ## <a name="FeedbackModule"> What can i do on feedback module ? </a>
 Once the feedback option have been selected it will display the main feedback screen. This one will have different user interfaces according to the program type . 
 
-* The first new feature is the filtering method that is implemented ( By Critical or non Critical for HNQIS and by Indicator or Technical area for RDQA ) as image above shows.
+* The first new feature is the filtering method that is implemented ( By Critical or non Critical for HNQIS and by Indicator or Technical area for RDQA ).
 
-* Selecting the option " Show only failed " activates a second level of filtering that allow the user to display the questions that have a "No" by answer
+* Selecting the option " Show only failed " activates a second level of filtering that allow the user to display the questions that have an incorrect answer
 
 <img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Show%20only%20failed.jpeg" width="240" height="420">
 
 * The scores of all sections ( Or by indicator in case of RDQA ) will be visible on the program feedback screen.
 
-* One of the most recent version of the Android Fork App allows the user to share this feedback with a colleague. For example if the user needs to share this info on Gmail he/she can click on the right bottom share icon of the feedback screen then select Gmail.
+* One of the most recent version of the Android Fork App allows the user to share the feedback using email, sms or any other messaging media 9n the device. 
 
 <img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Share%20function.jpeg" width="460" height="420">
 
-As the image above shows the Email body will be automatically filled with the Assessment conducted date, the assessment type and the link where the person who is receiving the email can find the whole feedback.
-
-
-
-
+As the image above displays, the email body will be automatically filled with the assessment's date, type and the link where the person who is receiving the email can find the whole feedback.
 
 # <a name="Displaying"> How to display the Feedback module </a>
 To active the feedback module (_See the left image below_):
