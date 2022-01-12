@@ -11,9 +11,9 @@ This section provides information of the different versions of the Fork App that
      * <a href="#V2.2.2"> Version 2.2.2 </a>
      * <a href="#V2.1.2"> Version 2.1.2 </a>
 
-### <a name="Upcoming"> Upcoming Releases </a>
+## <a name="Upcoming"> Upcoming Releases </a>
 
-### <a name="Current"> Current Release </a>
+## <a name="Current"> Current Release </a>
 ### <a name="V2.4.3"> Version 2.4.3 </a>
 <table >
     <tr>
@@ -41,7 +41,7 @@ This section provides information of the different versions of the Fork App that
 
 <br/>
 
-### <a name="Previous"> Previous Releases </a>
+## <a name="Previous"> Previous Releases </a>
 ### <a name="V2.4.2"> Version 2.4.2 </a>
 <table >
     <tr>
