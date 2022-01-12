@@ -1,15 +1,19 @@
 # <a name="top"> Content </a>
 
 This section provides information of the different versions of the Fork App that currently have been released and some details about each release. You will also be able to download any version you need.
+* <a href ="#Upcoming"> Upcoming Releases </a>
+* <a href ="#Current"> Current Version </a>
+     * <a href="#V2.4.3"> Version 2.4.3 </a>
+* <a href ="#Previous"> Previous Releases </a>
+     * <a href="#V2.4.2"> Version 2.4.2 </a>
+     * <a href="#V2.3.2"> Version 2.3.2 </a>
+     * <a href="#V2.3.1"> Version 2.3.1 </a>
+     * <a href="#V2.2.2"> Version 2.2.2 </a>
+     * <a href="#V2.1.2"> Version 2.1.2 </a>
 
-* <a href="#V2.4.3"> Release 2.4.3 </a>
-* <a href="#V2.4.2"> Release 2.4.2 </a>
-* <a href="#V2.3.2"> Release 2.3.2 </a>
-* <a href="#V2.3.1"> Release 2.3.1 </a>
-* <a href="#V2.2.2"> Release 2.2.2 </a>
-* <a href="#V2.1.2"> Release 2.1.2 </a>
+### <a name="Upcoming"> Upcoming Releases </a>
 
-
+### <a name="Current"> Current Release </a>
 ### <a name="V2.4.3"> Version 2.4.3 </a>
 <table >
     <tr>
@@ -37,6 +41,7 @@ This section provides information of the different versions of the Fork App that
 
 <br/>
 
+### <a name="Previous"> Previous Releases </a>
 ### <a name="V2.4.2"> Version 2.4.2 </a>
 <table >
     <tr>
