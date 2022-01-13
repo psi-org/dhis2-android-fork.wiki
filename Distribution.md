@@ -1,4 +1,4 @@
-<p> The best option for distributing DHIS2’s Android App will always be using your own MDM.  PSI recommends the use of Scalefusion. Please contact kniang@psi.org to get further information about licencing and corporate pricing negotiated by PSI DC. </p>
+<p> The best option for distributing DHIS2’s Android App will always be using your own MDM.  PSI recommends the use of Scalefusion. Please contact  <a href="mailto:kniang@psi.org?Subject=MDM%20Pricing%20Consult"> kniang@psi.org </a>to get further information about licencing and corporate pricing negotiated by PSI DC. </p>
 
 <p> Alternatively you can use PSI’s Google App Store distribution, which is based on stable Android releases that are guaranteed to run for RDQA and HNQIS 2.0 implementations. </p>
 
