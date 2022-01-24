@@ -4,7 +4,7 @@
 <img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Logo.png" width="240" height="240">
  
 * <a href="#General"> General </a>
-* <a href="#FeedbackModule"> What can i do on feedback Module  </a>
+* <a href="#FeedbackModule"> What can I do on feedback Module  </a>
 * <a href="#Displaying"> Displaying the feedback module </a>
 * <a href="#VS"> The feedback screen for HNQIS and RDQA </a>
 * <a href="#WSU"> Why should i use it ? </a>
@@ -21,7 +21,7 @@ _HNQIS and RDQA feedback home screen_
 
  This tab provides information to the user in understanding the correct execution of related procedures, allowing him/ her to filter the areas that are most in need of feedback.
 
-## <a name="FeedbackModule"> What can i do on feedback module ? </a>
+## <a name="FeedbackModule"> What can I do on feedback module ? </a>
 Once the feedback option have been selected it will display the main feedback screen. This one will have different user interfaces according to the program type . 
 
 * The first new feature is the filtering method that is implemented ( By Critical or non Critical for HNQIS and by Indicator or Technical area for RDQA ).
