@@ -2,6 +2,7 @@
 
 This section provides information of the different versions of the Fork App that currently have been released and some details about each release. You will also be able to download any version you need.
 * <a href ="#Upcoming"> Upcoming Releases </a>
+     * <a href="#V2.5.1"> Version 2.5.1 </a>
 * <a href ="#Current"> Current Version </a>
      * <a href="#V2.4.3"> Version 2.4.3 </a>
 * <a href ="#Previous"> Previous Releases </a>
@@ -12,6 +13,31 @@ This section provides information of the different versions of the Fork App that
      * <a href="#V2.1.2"> Version 2.1.2 </a>
 
 ## <a name="Upcoming"> Upcoming Releases </a>
+### <a name="V2.5.1"> Version 2.5.1 </a>
+<table >
+    <tr>
+        <td >Released on </td>
+        <td > - </td>
+    </tr>
+    <tr>
+        <td >Features</td>
+        <td >-</td>
+    </tr>
+    <tr>
+        <td >Bug fixing</td>
+        <td > - </td>
+    </tr>
+     <tr>
+        <td >APK </td>
+        <td > <A HREF="Link nueva apk"> 2.5.1</A></td>
+    </tr>
+ <tr>
+        <td > Gplay </td>
+        <td > - </td>
+    </tr>
+</table>
+
+<br/>
 
 ## <a name="Current"> Current Release </a>
 ### <a name="V2.4.3"> Version 2.4.3 </a>
