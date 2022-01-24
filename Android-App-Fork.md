@@ -7,7 +7,7 @@
 * <a href="#FeedbackModule"> What can I do on feedback Module  </a>
 * <a href="#Displaying"> Displaying the feedback module </a>
 * <a href="#VS"> The feedback screen for HNQIS and RDQA </a>
-* <a href="#WSU"> Why should i use it ? </a>
+* <a href="#WSU"> Why should you use it ? </a>
 
 
 
