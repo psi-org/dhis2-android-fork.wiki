@@ -32,7 +32,7 @@ Once the feedback option have been selected it will display the main feedback sc
 
 * The scores of all sections ( Or by indicator in case of RDQA ) will be visible on the program feedback screen.
 
-* One of the most recent version of the Android Fork App allows the user to share the feedback using email, sms or any other messaging media 9n the device. 
+* One of the most recent version of the Android Fork App allows the user to share the feedback using email, sms or any other messaging media in the device. 
 
 <img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Share%20function.jpeg" width="460" height="420">
 
