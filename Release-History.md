@@ -31,10 +31,6 @@ This section provides information of the different versions of the Fork App that
         <td >APK </td>
         <td > <A HREF="Link nueva apk"> 2.5.1</A></td>
     </tr>
- <tr>
-        <td > Gplay </td>
-        <td > - </td>
-    </tr>
 </table>
 
 <br/>
@@ -72,7 +68,7 @@ This section provides information of the different versions of the Fork App that
 <table >
     <tr>
         <td >Released on </td>
-        <td >Aug 20, 2021</td>
+        <td >Aug 20, 2021<br>uploaded to gPlay: Dec 14, 2021</td>
     </tr>
     <tr>
         <td >Features</td>
