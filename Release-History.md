@@ -35,7 +35,7 @@ This section provides information of the different versions of the Fork App that
 
 <br/>
 
-## <a name="Current"> Pre-release Release </a>
+## <a name="Current"> Pre-release </a>
 ### <a name="V2.4.3"> Version 2.4.3 </a>
 <table >
     <tr>
