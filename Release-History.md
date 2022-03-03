@@ -3,10 +3,11 @@
 This section provides information of the different versions of the Fork App that currently have been released and some details about each release. You will also be able to download any version you need.
 * <a href ="#Upcoming"> Upcoming Releases </a>
      * <a href="#V2.5.1"> Version 2.5.1 </a>
-* <a href ="#Current"> Current Version </a>
+* <a href ="#Pre-release"> Current Version </a>
      * <a href="#V2.4.3"> Version 2.4.3 </a>
-* <a href ="#Previous"> Previous Releases </a>
+* <a href ="#Current"> Current Version </a>
      * <a href="#V2.4.2"> Version 2.4.2 </a>
+* <a href ="#Previous"> Previous Releases </a>
      * <a href="#V2.3.2"> Version 2.3.2 </a>
      * <a href="#V2.3.1"> Version 2.3.1 </a>
      * <a href="#V2.2.2"> Version 2.2.2 </a>
