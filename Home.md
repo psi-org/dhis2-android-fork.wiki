@@ -1,4 +1,6 @@
-# **Table of Content**
+<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Logo.png" width="150" height="140">
+
+# Table of Content
 
 * [PSI Fork android app ](https://github.com/psi-org/dhis2-android-fork/wiki/Android-App-Fork#psis-android-app-fork)
      * [General info](https://github.com/psi-org/dhis2-android-fork/wiki/Android-App-Fork#-general-)
