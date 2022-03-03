@@ -1,7 +1,7 @@
 # Welcome to the PSI Fork Android App documentation
 <img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Logo.png" width="150" height="140">
 
-In this short guide you'll find information about the features in the app, a summary of how PSI is using it for RDQA and HNQIS tools, recommendatios about the distribution of the app and how to download it. 
+In this short guide you'll find information about the exclusive features in the app, a summary of how PSI is using it for RDQA and HNQIS tools, recommendatios about the distribution of the app and how to download it. 
 
 # Content
 
