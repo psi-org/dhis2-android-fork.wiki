@@ -1,8 +1,9 @@
+# Welcome
 <img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Logo.png" width="150" height="140">
 
 # Table of Content
 
-* [PSI Fork android app ](https://github.com/psi-org/dhis2-android-fork/wiki/Android-App-Fork#psis-android-app-fork)
+* [PSI Fork Android App ](https://github.com/psi-org/dhis2-android-fork/wiki/Android-App-Fork#psis-android-app-fork)
      * [General info](https://github.com/psi-org/dhis2-android-fork/wiki/Android-App-Fork#-general-)
 
      * [What can i do on Feedback Module ?](https://github.com/psi-org/dhis2-android-fork/wiki/Android-App-Fork#-what-can-i-do-on-feedback-module--)
