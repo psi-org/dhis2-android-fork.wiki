@@ -15,7 +15,7 @@
 
 As of Nov 2021, PSI’s app has extra functionality that will display a **Feedback** tab located on the 3 dots menu when a Program of type “HNQIS” or “RDQA”.
 
-<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/feedback%20home%20screen.jpeg" width="460" height="420">
+<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/feedback%20home%20screen.jpeg" width="660" height="620">
 
 _HNQIS and RDQA feedback home screen_
 
@@ -28,13 +28,13 @@ Once the feedback option have been selected it will display the main feedback sc
 
 * Selecting the option " Show only failed " activates a second level of filtering that allow the user to display the questions that have an incorrect answer
 
-<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Show%20only%20failed.jpeg" width="240" height="420">
+<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Show%20only%20failed.jpeg" width="300" height="533">
 
 * The scores of all sections ( Or by indicator in case of RDQA ) will be visible on the program feedback screen.
 
 * One of the most recent version of the Android Fork App allows the user to share the feedback using email, sms or any other messaging media in the device. 
 
-<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Share%20function.jpeg" width="460" height="420">
+<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Share%20function.jpeg" width="660" height="620">
 
 As the image above displays, the email body will be automatically filled with the assessment's date, type and the link where the person who is receiving the email can find the whole feedback.
 
@@ -45,7 +45,7 @@ To active the feedback module (_See the left image below_):
 3. Select _**Feedback**_ Option
 
 
-<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/how%20to%20display%20feedback.jpeg" width="460" height="420">
+<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/how%20to%20display%20feedback.jpeg" width="660" height="620">
 
 _Displaying Feedback module on HNQIS and RDQA programs_
 
