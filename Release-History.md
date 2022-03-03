@@ -35,7 +35,7 @@ This section provides information of the different versions of the Fork App that
 
 <br/>
 
-## <a name="Current"> Pre-release </a>
+## <a name="Pre-release"> Pre-release </a>
 ### <a name="V2.4.3"> Version 2.4.3 </a>
 <table >
     <tr>
@@ -53,7 +53,7 @@ This section provides information of the different versions of the Fork App that
     </tr>
      <tr>
         <td >APK </td>
-        <td > <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V2.4.3/dhis2-v2.4.3-eyeseetea-fork-1-psi-debug.apk"> 2.4.3</A></td>
+        <td > <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V2.4.3/dhis2-v2.4.3.apk"> 2.4.3</A></td>
     </tr>
  <tr>
         <td > Gplay </td>
@@ -61,9 +61,7 @@ This section provides information of the different versions of the Fork App that
     </tr>
 </table>
 
-<br/>
-
-## <a name="Previous"> Previous Releases </a>
+## <a name="Current"> Current Release </a>
 ### <a name="V2.4.2"> Version 2.4.2 </a>
 <table >
     <tr>
@@ -84,10 +82,10 @@ This section provides information of the different versions of the Fork App that
     </tr>
 </table>
 
+
 <br/>
 
-
-
+## <a name="Previous"> Previous Releases </a>
 ### <a name="V2.3.2"> Version 2.3.2 </a>
 <table >
     <tr>
