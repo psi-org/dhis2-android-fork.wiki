@@ -1,8 +1,5 @@
 <a name="top"></a>
-# PSI’s Android App fork 
-
-<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Logo.png" width="240" height="240">
- 
+# Content
 * <a href="#General"> General </a>
 * <a href="#FeedbackModule"> What can I do on feedback Module  </a>
 * <a href="#Displaying"> Displaying the feedback module </a>
