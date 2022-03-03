@@ -53,7 +53,7 @@ _Displaying Feedback module on HNQIS and RDQA programs_
 
 
 For more information about the functionality of each interface here is their corresponding Documentation :
-1. HNQIS 2.0
+1. [HNQIS 2.0](https://github.com/psi-org/hnqis2/wiki)
 2. [RDQA](https://github.com/psi-org/rdqa/wiki/PSI-Android-unique-features)
 
 # <a name="WSU">Why should you use it ?</a>
