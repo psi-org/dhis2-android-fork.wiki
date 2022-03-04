@@ -14,15 +14,15 @@ This section provides information of the different versions of the Fork App that
      * <a href="#V2.1.2"> Version 2.1.2 </a>
 
 ## <a name="Upcoming"> Upcoming Releases </a>
-### <a name="V2.5.1"> Version 2.5.1 </a>
+### <a name="V2.5.2"> Version 2.5.2 </a>
 <table >
     <tr>
         <td >Released on </td>
-        <td > - </td>
+        <td > expected for late March 2022 </td>
     </tr>
     <tr>
         <td >Features</td>
-        <td >-</td>
+        <td >Merge with UiO's 2.5.2</td>
     </tr>
     <tr>
         <td >Bug fixing</td>
