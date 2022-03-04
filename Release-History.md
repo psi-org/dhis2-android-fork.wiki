@@ -41,11 +41,11 @@ This section provides information of the different versions of the Fork App that
 <table >
     <tr>
         <td >Released on </td>
-        <td > Dec 15th, 2021 </td>
+        <td > under testing (Feb 2022) </td>
     </tr>
     <tr>
         <td >Features</td>
-        <td >2.4.3 official code merged.</td>
+        <td >2.4.3 official code merged. Use of new Program Attribute for HNQIS2 programs</td>
     </tr>
     <tr>
         <td >Bug fixing</td>
