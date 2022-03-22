@@ -2,7 +2,7 @@
 
 This section provides information of the different versions of the Fork App that currently have been released and some details about each release. You will also be able to download any version you need.
 * <a href ="#Upcoming"> Upcoming Releases </a>
-     * <a href="#V2.5.1"> Version 2.5.1 </a>
+     * <a href="#V2.5.2"> Version 2.5.2 </a>
 * <a href ="#Pre-release"> Pre-release </a>
      * <a href="#V2.4.3"> Version 2.4.3 </a>
 * <a href ="#Current"> Current Release </a>
@@ -20,7 +20,7 @@ This section provides information of the different versions of the Fork App that
 | ----------- | ----------- |
 | Features   | Merge with UiO's 2.5.2    |
 | Bug fixing  |  -        |
-| APK |  <A HREF="Link nueva apk"> 2.5.1</A>       |
+| APK |  <A HREF="Link nueva apk"> 2.5.2</A>       |
 
 
 
