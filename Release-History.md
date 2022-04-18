@@ -2,6 +2,8 @@
 
 This section provides information of the different versions of the Fork App that currently have been released and some details about each release. You will also be able to download any version you need.
 * <a href ="#Upcoming"> Upcoming Releases </a>
+     * <a href="#V2.5.X"> Version 2.5.X </a>
+* <a href ="#Latest"> Latest Release </a>
      * <a href="#V2.5.2"> Version 2.5.2 </a>
 * <a href ="#Pre-release"> Pre-release </a>
      * <a href="#V2.4.3"> Version 2.4.3 </a>
@@ -14,16 +16,24 @@ This section provides information of the different versions of the Fork App that
      * <a href="#V2.1.2"> Version 2.1.2 </a>
 
 ## <a name="Upcoming"> Upcoming Releases </a>
+### <a name="V2.5.X"> Version 2.5.X </a>
+
+|   Released on   | expected for ... |
+| ----------- | ----------- |
+| Features   | Merge with UiO's 2.5.X    |
+| Bug fixing  |  -        |
+| APK |  <A HREF="Link nueva apk"> 2.5.X </A>       |
+
+
+## <a name ="Latest"> Latest Release </a>
 ### <a name="V2.5.2"> Version 2.5.2 </a>
 
 |   Released on   | expected for late March 2022 |
 | ----------- | ----------- |
 | Features   | Merge with UiO's 2.5.2    |
 | Bug fixing  |  -        |
-| APK |  <A HREF="Link nueva apk"> 2.5.2</A>       |
-
-
-
+| APK |  <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V%202.5.2/dhis2-v2.5.2-psi-fork-1-psi-debug.apk"> 2.5.2</A>       |
+ 
 ## <a name="Pre-release"> Pre-release </a>
 ### <a name="V2.4.3"> Version 2.4.3 </a>
 
