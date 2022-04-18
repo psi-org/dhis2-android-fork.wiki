@@ -28,9 +28,9 @@ This section provides information of the different versions of the Fork App that
 ## <a name ="Latest"> Latest Release </a>
 ### <a name="V2.5.2"> Version 2.5.2 </a>
 
-|   Released on   | expected for late March 2022 |
+|   Released on   | April 2022 |
 | ----------- | ----------- |
-| Features   | Merge with UiO's 2.5.2    |
+| Features   | - Split mandatory and critical questions <br> - Update to official Android app 2.5.2 code   |
 | Bug fixing  |  -        |
 | APK |  <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V%202.5.2/dhis2-v2.5.2-psi-fork-1-psi-debug.apk"> 2.5.2</A>       |
  
