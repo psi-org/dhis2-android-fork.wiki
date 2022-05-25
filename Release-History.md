@@ -2,21 +2,19 @@
 
 This section provides information of the different versions of the Fork App that currently have been released and some details about each release. You will also be able to download any version you need.
 * <a href ="#Upcoming"> Upcoming Releases </a>
-     * <a href="#V2.5.X"> Version 2.5.X </a>
-* <a href ="#Latest"> Latest Release </a>
-     * <a href="#V2.5.2"> Version 2.5.2 </a>
-* <a href ="#Pre-release"> Pre-release </a>
-     * <a href="#V2.4.3"> Version 2.4.3 </a>
+     * <a href="#V2.6.X"> Version 2.6.X </a>
 * <a href ="#Current"> Current Release </a>
-     * <a href="#V2.4.2"> Version 2.4.2 </a>
+     * <a href="#V2.5.2"> Version 2.5.2 </a>
 * <a href ="#Previous"> Previous Releases </a>
+     * <a href="#V2.4.3"> Version 2.4.3 </a>
+     * <a href="#V2.4.2"> Version 2.4.2 </a>
      * <a href="#V2.3.2"> Version 2.3.2 </a>
      * <a href="#V2.3.1"> Version 2.3.1 </a>
      * <a href="#V2.2.2"> Version 2.2.2 </a>
      * <a href="#V2.1.2"> Version 2.1.2 </a>
 
-## <a name="Upcoming"> Upcoming Releases </a>
-### <a name="V2.6.X"> Version 2.5.X </a>
+## <a name="Upcoming"> Upcoming Releases Aug/ Sept 2022 </a>
+### <a name="V2.6.X"> Version 2.6.X </a>
 
 |   Released on   | expected for ... |
 | ----------- | ----------- |
@@ -25,7 +23,7 @@ This section provides information of the different versions of the Fork App that
 | APK |  <A HREF="Link nueva apk"> 2.6.X </A>       |
 
 
-## <a name ="Latest"> Latest Release </a>
+## <a name ="Current"> Current Release </a>
 ### <a name="V2.5.2"> Version 2.5.2 </a>
 
 |   Released on   | May 25, 2022 |
@@ -36,7 +34,7 @@ This section provides information of the different versions of the Fork App that
 
 
 
-## <a name="Current"> Current Release </a>
+## <a name="Previous"> Previous Releases </a>
 ### <a name="V2.4.2"> Version 2.4.2 </a>
 
 
@@ -47,7 +45,6 @@ This section provides information of the different versions of the Fork App that
 | APK |  <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V2.4.2/dhis2-v2.4.2-psi-fork-1-debug.apk"> 2.4.2</A>      |
 
 
-## <a name="Previous"> Previous Releases </a>
 ### <a name="V2.3.2"> Version 2.3.2 </a>
 
 
