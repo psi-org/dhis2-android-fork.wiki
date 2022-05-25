@@ -16,33 +16,24 @@ This section provides information of the different versions of the Fork App that
      * <a href="#V2.1.2"> Version 2.1.2 </a>
 
 ## <a name="Upcoming"> Upcoming Releases </a>
-### <a name="V2.5.X"> Version 2.5.X </a>
+### <a name="V2.6.X"> Version 2.5.X </a>
 
 |   Released on   | expected for ... |
 | ----------- | ----------- |
-| Features   | Merge with UiO's 2.5.X    |
+| Features   | Merge with UiO's 2.6.X    |
 | Bug fixing  |  -        |
-| APK |  <A HREF="Link nueva apk"> 2.5.X </A>       |
+| APK |  <A HREF="Link nueva apk"> 2.6.X </A>       |
 
 
 ## <a name ="Latest"> Latest Release </a>
 ### <a name="V2.5.2"> Version 2.5.2 </a>
 
-|   Released on   | April 2022 |
+|   Released on   | May 25, 2022 |
 | ----------- | ----------- |
 | Features   | - Split mandatory and critical questions <br> - Update to official Android app 2.5.2 code   |
 | Bug fixing  |  -        |
 | APK |  <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V%202.5.2/dhis2-v2.5.2-psi-fork-1-psi-debug.apk"> 2.5.2</A>       |
- 
-## <a name="Pre-release"> Pre-release </a>
-### <a name="V2.4.3"> Version 2.4.3 </a>
 
-|   Released on   | under testing (Feb 2022) |
-| ----------- | ----------- |
-| Features   | 2.4.3 official code merged. Use of new Program Attribute for HNQIS2 programs |
-| Bug fixing  |  - Backport solution for “PRs that assign value from DE to TEA doesn’t work unless you open the registration form” from 2.5 to 2.4.3 <br> - Feedback performance issue       |
-| APK |  <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V2.4.3/dhis2-v2.4.3.apk"> 2.4.3</A>       |
-| Gplay |  Uploaded on Jan 4th/ 2022       |
 
 
 ## <a name="Current"> Current Release </a>
