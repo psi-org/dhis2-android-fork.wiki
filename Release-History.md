@@ -15,7 +15,7 @@ This section provides information of the different versions of the Fork App that
 
 ## <a name="Upcoming"> Upcoming Releases Aug/ Sept 2022 </a>
 ### <a name="V2.6.X"> Version 2.6.X </a>
-
+| ----------- | ----------- |
 | Features   | Merge with UiO's 2.6.X    |
 | Bug fixing  |  -        |
 | APK |  <A HREF="Link nueva apk"> 2.6.X </A>       |
