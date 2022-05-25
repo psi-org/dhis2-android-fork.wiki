@@ -27,8 +27,8 @@ This section provides information of the different versions of the Fork App that
 
 |   Released on   | May 25, 2022 |
 | ----------- | ----------- |
-| Features   | - Split mandatory and critical questions <br> - Make all feedback rows reactive to user click <br> - Do not show feedback for questions with null value <br> - Do not show a level 1 without children in feedback screen- Update to official Android app 2.5.2 code |
-| Bug fixing  |  -  Fix fab overlapping with arrows in feedback      |
+| Features   | - Split mandatory and critical questions <br> - Make all feedback rows reactive to user click <br> - Do not show feedback for questions with null value <br> - Do not show a level 1 without children in feedback screen <br> - Update to official Android app 2.5.2 code |
+| Bug fixing  |  -  Fix fab overlapping with arrows in feedback  |
 | APK |  <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V%202.5.2/dhis2-v2.5.2-psi-fork-1-psi-debug.apk"> 2.5.2</A>       |
 
 
@@ -39,7 +39,7 @@ This section provides information of the different versions of the Fork App that
 
 |   Released on   | Aug 20, 2021 (uploaded to gPlay: Dec 14, 2021) |
 | ----------- | ----------- |
-| Features   | 2.4.2 official code merged <br/> - moving feedback to an option in thetop-right menu <br/> - Sharing feedback message URL changed. <br/> - Custom label for event's name removed. |
+| Features   | - moving feedback to an option in thetop-right menu <br/> - Sharing feedback message URL changed. <br/> - Custom label for event's name removed. <br> - 2.4.2 official code merged|
 | Bug fixing  | PR with undefined Program Stage assigning values to DEs from other Program Stages. <br/> - Feedback performance issue.  |
 | APK |  <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V2.4.2/dhis2-v2.4.2-psi-fork-1-debug.apk"> 2.4.2</A>      |
 
