@@ -29,7 +29,7 @@ This section provides information of the different versions of the Fork App that
 | ----------- | ----------- |
 | Features   | - Split mandatory and critical questions <br> - Make all feedback rows reactive to user click <br> - Do not show feedback for questions with null value <br> - Do not show a level 1 without children in feedback screen <br> - Update to official Android app 2.5.2 code |
 | Bug fixing  |  -  Fix fab overlapping with arrows in feedback  |
-| APK |  <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V%202.5.2/dhis2-v2.5.2-psi-fork-1-psi-debug.apk"> 2.5.2</A>       |
+| APK |  <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V%202.5.2/dhis2-v2.5.2-psi-fork-1-psi-debug.apk"> 2.5.2</A> ,  <A HREF="https://github.com/psi-org/dhis2-android-fork/blob/main/APKs/V%202.5.2%20Unlocked%20screen/dhis2-v2.5.2-psi-fork-2-psi-debug.apk"> 2.5.2 (Sharing screen unlocked)</A>        |
 
 
 
